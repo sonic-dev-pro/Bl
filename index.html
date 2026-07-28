@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>꧁❥❥ 𝐁𝐋𝐔𝐄 𝐋𝐎𝐂𝐊 ❀❀꧂ | النقابة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo">꧁❥❥ 𝐁𝐋𝐔𝐄 𝐋𝐎𝐂𝐊 ❀❀꧂</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Particles Container -->
+    <div id="particles-container"></div>
+
+    <!-- Background -->
+    <div class="background-layer">
+        <img src="https://files.catbox.moe/9zukav.jpg" alt="Background" class="bg-image">
+        <div class="bg-overlay"></div>
+        <div class="bg-gradient"></div>
+        <div class="smoke-effect"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="header-content">
+            <div class="logo-section">
+                <span class="logo-icon">⚡</span>
+                <h1 class="logo-text">꧁❥❥ 𝐁𝐋𝐔𝐄 𝐋𝐎𝐂𝐊 ❀❀꧂</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <button class="nav-link active" data-section="home">الرئيسية</button>
+                <button class="nav-link" data-section="members">الأعضاء</button>
+                <button class="nav-link" data-section="ranks">الرتب</button>
+                <button class="nav-link" data-section="news">الأخبار</button>
+                <button class="nav-link" data-section="about">حول النقابة</button>
+            </nav>
+
+            <div class="header-actions">
+                <button id="login-btn" class="btn-glass btn-login">
+                    <span>🔐</span> تسجيل الدخول
+                </button>
+                <a href="https://chat.whatsapp.com/LF7uaGPYdIx75kQTeoQ906" target="_blank" class="btn-glass btn-join">
+                    <span>🎮</span> الانضمام إلى النقابة
+                </a>
+                <button id="music-toggle" class="music-btn">
+                    <span class="music-icon">🎵</span>
+                </button>
+            </div>
+
+            <button class="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <nav class="mobile-nav">
+            <button class="mobile-nav-link active" data-section="home">الرئيسية</button>
+            <button class="mobile-nav-link" data-section="members">الأعضاء</button>
+            <button class="mobile-nav-link" data-section="ranks">الرتب</button>
+            <button class="mobile-nav-link" data-section="news">الأخبار</button>
+            <button class="mobile-nav-link" data-section="about">حول النقابة</button>
+            <button id="mobile-login-btn" class="btn-glass btn-login mobile-login">
+                <span>🔐</span> تسجيل الدخول
+            </button>
+            <a href="https://chat.whatsapp.com/LF7uaGPYdIx75kQTeoQ906" target="_blank" class="btn-glass btn-join mobile-join">
+                <span>🎮</span> الانضمام إلى النقابة
+            </a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Home Section - Hero -->
+        <section id="home" class="section active">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-pulse"></span>
+                        <span class="badge-text">نقابة النخبة</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">꧁❥❥</span>
+                        <span class="title-main">BLUE LOCK</span>
+                        <span class="title-line">❀❀꧂</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle typing-animation">
+                        فقط الأقوى يستحق العرش.
+                    </p>
+                    
+                    <div class="hero-description">
+                        <p>انضم إلينا في رحلة نحو القمة، حيث يصنع الأبطال أساطيرهم ويحققون المجد.</p>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="https://chat.whatsapp.com/LF7uaGPYdIx75kQTeoQ906" target="_blank" class="btn-hero btn-primary">
+                            <span class="btn-glow"></span>
+                            <span class="btn-content">
+                                <span>🚀</span>
+                                الانضمام إلى النقابة
+                            </span>
+                        </a>
+                        <button class="btn-hero btn-secondary" onclick="scrollToSection('members')">
+                            <span class="btn-content">
+                                <span>👥</span>
+                                تعرف على الأعضاء
+                            </span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <div class="frame-glow"></div>
+                        <div class="floating-elements">
+                            <span class="float-item item-1">⚽</span>
+                            <span class="float-item item-2">⭐</span>
+                            <span class="float-item item-3">👑</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="stats-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number" data-target="150">0</div>
+                        <div class="stat-label">عدد الأعضاء</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👑</div>
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">عدد القادة</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-number" data-target="11">0</div>
+                        <div class="stat-label">عدد الرتب</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📰</div>
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">عدد الأخبار</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                </div>
+                <p class="last-update">آخر تحديث: <span id="update-time"></span></p>
+            </div>
+
+            <!-- Features Section -->
+            <div class="features-section">
+                <h2 class="section-title">
+                    <span class="title-decoration">✦</span>
+                    لماذا تختارنا؟
+                    <span class="title-decoration">✦</span>
+                </h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>هدف واحد</h3>
+                        <p>نسعى جميعاً نحو هدف واحد وهو الوصول للقمة والتميز</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💪</div>
+                        <h3>قوة وتحدٍ</h3>
+                        <p>نتحدى أنفسنا يومياً لنصبح أفضل نسخة منا</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h3>فريق متكامل</h3>
+                        <p>نعمل كفريق واحد يدعم بعضه البعض دائماً</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <h3>مجد وألق</h3>
+                        <p>نحقق الإنجازات ونصنع المجد مع كل خطوة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Members Section -->
+        <section id="members" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-decoration">⚔</span>
+                    أعضاء النقابة
+                    <span class="title-decoration">⚔</span>
+                </h2>
+                <p class="section-subtitle">تعرف على أبطالنا المميزين</p>
+            </div>
+
+            <div class="members-controls">
+                <div class="search-box">
+                    <input type="text" id="member-search" placeholder="🔍 ابحث عن عضو...">
+                </div>
+                <div class="filter-box">
+                    <select id="rank-filter">
+                        <option value="all">جميع الرتب</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="members-grid" id="members-grid">
+                <!-- Members will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Ranks Section -->
+        <section id="ranks" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-decoration">👑</span>
+                    نظام الرتب
+                    <span class="title-decoration">👑</span>
+                </h2>
+                <p class="section-subtitle">تسلق سلم المجد وحقق أعلى الرتب</p>
+            </div>
+
+            <div class="ranks-container" id="ranks-container">
+                <!-- Ranks will be loaded here -->
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="news" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-decoration">📰</span>
+                    آخر الأخبار
+                    <span class="title-decoration">📰</span>
+                </h2>
+                <p class="section-subtitle">تابع آخر المستجدات والأحداث</p>
+            </div>
+
+            <div class="news-container" id="news-container">
+                <!-- News will be loaded here -->
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-decoration">ℹ</span>
+                    حول النقابة
+                    <span class="title-decoration">ℹ</span>
+                </h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-card main-about">
+                    <div class="about-icon">꧁❥❥ 𝐁𝐋𝐔𝐄 𝐋𝐎𝐂𝐊 ❀❀꧂</div>
+                    <h3>قصتنا</h3>
+                    <p>نقابة BLUE LOCK هي تجمع للأبطال الطموحين الذين يسعون لتحقيق التميز والتفوق. انطلقت رحلتنا من شغف واحد وهو بناء مجتمع قوي ومتماسك يجمع بين المهارة والإخلاص.</p>
+                    <p>نؤمن بأن كل عضو لديه القدرة على صنع التغيير وتحقيق المستحيل. معاً نبني إرثاً خالداً.</p>
+                </div>
+
+                <div class="about-stats">
+                    <div class="about-stat">
+                        <span class="stat-value">2024</span>
+                        <span class="stat-info">سنة التأسيس</span>
+                    </div>
+                    <div class="about-stat">
+                        <span class="stat-value">∞</span>
+                        <span class="stat-info">طموح بلا حدود</span>
+                    </div>
+                    <div class="about-stat">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-info">نشاط مستمر</span>
+                    </div>
+                </div>
+
+                <div class="about-values">
+                    <h3>قيمنا</h3>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <span class="value-icon">🎯</span>
+                            <span class="value-text">التركيز على الهدف</span>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">💪</span>
+                            <span class="value-text">العمل الجاد</span>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">🤝</span>
+                            <span class="value-text">التعاون الجماعي</span>
+                        </div>
+                        <div class="value-item">
+                            <span class="value-icon">🏆</span>
+                            <span class="value-text">السعي للتميز</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content login-modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon">🔐</div>
+                <h2>تسجيل الدخول</h2>
+                <p>أدخل بياناتك للوصول لوحة التحكم</p>
+            </div>
+            <form id="login-form" class="login-form">
+                <div class="form-group">
+                    <label for="username">اسم المستخدم</label>
+                    <input type="text" id="username" name="username" placeholder="أدخل اسم المستخدم" required>
+                    <span class="input-icon">👤</span>
+                </div>
+                <div class="form-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" name="password" placeholder="أدخل كلمة المرور" required>
+                    <span class="input-icon">🔒</span>
+                </div>
+                <div id="login-error" class="error-message"></div>
+                <button type="submit" class="btn-submit">
+                    <span>دخول</span>
+                    <span class="btn-loader"></span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-panel" class="admin-panel">
+        <div class="admin-sidebar">
+            <div class="sidebar-header">
+                <span class="sidebar-logo">⚡</span>
+                <h3>لوحة التحكم</h3>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="sidebar-link active" data-panel="dashboard">
+                    <span>📊</span> الرئيسية
+                </button>
+                <button class="sidebar-link" data-panel="manage-members">
+                    <span>👥</span> إدارة الأعضاء
+                </button>
+                <button class="sidebar-link" data-panel="manage-ranks">
+                    <span>👑</span> إدارة الرتب
+                </button>
+                <button class="sidebar-link" data-panel="manage-news">
+                    <span>📰</span> إدارة الأخبار
+                </button>
+                <button class="sidebar-link" data-panel="settings">
+                    <span>⚙️</span> الإعدادات
+                </button>
+                <button class="sidebar-link" data-panel="admin-stats">
+                    <span>📈</span> الإحصائيات
+                </button>
+            </nav>
+            <button id="logout-btn" class="logout-btn">
+                <span>🚪</span> تسجيل الخروج
+            </button>
+        </div>
+
+        <div class="admin-main">
+            <!-- Dashboard Panel -->
+            <div class="panel-content active" id="panel-dashboard">
+                <h2 class="panel-title">لوحة التحكم الرئيسية</h2>
+                <div class="dashboard-cards">
+                    <div class="dash-card">
+                        <div class="dash-icon">👥</div>
+                        <div class="dash-info">
+                            <span class="dash-number" id="dash-members">0</span>
+                            <span class="dash-label">إجمالي الأعضاء</span>
+                        </div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-icon">📰</div>
+                        <div class="dash-info">
+                            <span class="dash-number" id="dash-news">0</span>
+                            <span class="dash-label">إجمالي الأخبار</span>
+                        </div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-icon">👑</div>
+                        <div class="dash-info">
+                            <span class="dash-number" id="dash-ranks">0</span>
+                            <span class="dash-label">إجمالي الرتب</span>
+                        </div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-icon">⭐</div>
+                        <div class="dash-info">
+                            <span class="dash-number" id="dash-online">0</span>
+                            <span class="dash-label">متصل الآن</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="quick-actions">
+                    <h3>إجراءات سريعة</h3>
+                    <div class="actions-grid">
+                        <button class="action-btn" onclick="openAddMemberModal()">
+                            <span>➕</span> إضافة عضو
+                        </button>
+                        <button class="action-btn" onclick="openAddNewsModal()">
+                            <span>📝</span> إضافة خبر
+                        </button>
+                        <button class="action-btn" onclick="openPanel('settings')">
+                            <span>⚙️</span> الإعدادات
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manage Members Panel -->
+            <div class="panel-content" id="panel-manage-members">
+                <div class="panel-header">
+                    <h2 class="panel-title">إدارة الأعضاء</h2>
+                    <button class="btn-add" onclick="openAddMemberModal()">
+                        <span>➕</span> إضافة عضو جديد
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>الصورة</th>
+                                <th>الاسم</th>
+                                <th>الرتبة</th>
+                                <th>الحالة</th>
+                                <th>تاريخ الانضمام</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody id="members-table-body">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Manage Ranks Panel -->
+            <div class="panel-content" id="panel-manage-ranks">
+                <div class="panel-header">
+                    <h2 class="panel-title">إدارة الرتب</h2>
+                    <button class="btn-add" onclick="openAddRankModal()">
+                        <span>➕</span> إضافة رتبة جديدة
+                    </button>
+                </div>
+                <div class="ranks-admin-list" id="ranks-admin-list">
+                </div>
+            </div>
+
+            <!-- Manage News Panel -->
+            <div class="panel-content" id="panel-manage-news">
+                <div class="panel-header">
+                    <h2 class="panel-title">إدارة الأخبار</h2>
+                    <button class="btn-add" onclick="openAddNewsModal()">
+                        <span>➕</span> إضافة خبر جديد
+                    </button>
+                </div>
+                <div class="news-admin-list" id="news-admin-list">
+                </div>
+            </div>
+
+            <!-- Settings Panel -->
+            <div class="panel-content" id="panel-settings">
+                <h2 class="panel-title">الإعدادات</h2>
+                <form id="settings-form" class="settings-form">
+                    <div class="settings-group">
+                        <h3>إعدادات عامة</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>اسم النقابة</label>
+                                <input type="text" id="setting-guild-name" value="꧁❥❥ 𝐁𝐋𝐔𝐄 𝐋𝐎𝐂𝐊 ❀❀꧂">
+                            </div>
+                            <div class="form-group">
+                                <label>وصف النقابة</label>
+                                <textarea id="setting-guild-desc" rows="3">نقابة النخبة - فقط الأقوى يستحق العرش</textarea>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="settings-group">
+                        <h3>إعدادات المظهر</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>لون الأساسي</label>
+                                <input type="color" id="setting-primary-color" value="#0B4EFF">
+                            </div>
+                            <div class="form-group">
+                                <label>لون ثانوي</label>
+                                <input type="color" id="setting-secondary-color" value="#00D4FF">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>شفافية الخلفية: <span id="opacity-value">80</span>%</label>
+                            <input type="range" id="setting-opacity" min="50" max="100" value="80">
+                        </div>
+                    </div>
+
+                    <div class="settings-group">
+                        <h3>إعدادات المؤثرات</h3>
+                        <div class="toggle-group">
+                            <label class="toggle-label">
+                                <span>تشغيل الموسيقى تلقائياً</span>
+                                <input type="checkbox" id="setting-auto-music">
+                                <span class="toggle-switch"></span>
+                            </label>
+                            <label class="toggle-label">
+                                <span>تفعيل الجزيئات</span>
+                                <input type="checkbox" id="setting-particles" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                            <label class="toggle-label">
+                                <span>تفعيل تأثيرات Hover</span>
+                                <input type="checkbox" id="setting-hover-effects" checked>
+                                <span class="toggle-switch"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-save-settings">
+                        <span>💾</span> حفظ الإعدادات
+                    </button>
+                </form>
+            </div>
+
+            <!-- Admin Stats Panel -->
+            <div class="panel-content" id="panel-admin-stats">
+                <h2 class="panel-title">الإحصائيات التفصيلية</h2>
+                <div class="stats-charts">
+                    <div class="chart-card">
+                        <h3>توزيع الأعضاء حسب الرتب</h3>
+                        <div class="chart-placeholder" id="rank-distribution-chart">
+                        </div>
+                    </div>
+                    <div class="chart-card">
+                        <h3>نشاط الأعضاء</h3>
+                        <div class="activity-list" id="activity-list">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Member Modal -->
+    <div id="add-member-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2 id="member-modal-title">إضافة عضو جديد</h2>
+            <form id="member-form" class="admin-form">
+                <input type="hidden" id="member-id">
+                <div class="form-group">
+                    <label>صورة العضو (URL)</label>
+                    <input type="url" id="member-image" placeholder="https://example.com/image.jpg" required>
+                    <div class="image-preview" id="member-image-preview"></div>
+                </div>
+                <div class="form-group">
+                    <label>اسم العضو</label>
+                    <input type="text" id="member-name" placeholder="أدخل اسم العضو" required>
+                </div>
+                <div class="form-group">
+                    <label>الرتبة</label>
+                    <select id="member-rank" required>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>الوصف</label>
+                    <textarea id="member-desc" rows="3" placeholder="وصف قصير عن العضو"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>الحالة</label>
+                        <select id="member-status">
+                            <option value="متصل">🟢 متصل</option>
+                            <option value="مشغول">🟡 مشغول</option>
+                            <option value="غير متصل">⚫ غير متصل</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>تاريخ الانضمام</label>
+                        <input type="date" id="member-date" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span>💾</span> حفظ العضو
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Rank Modal -->
+    <div id="add-rank-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2 id="rank-modal-title">إضافة رتبة جديدة</h2>
+            <form id="rank-form" class="admin-form">
+                <input type="hidden" id="rank-id">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>اسم الرتبة</label>
+                        <input type="text" id="rank-name" placeholder="اسم الرتبة" required>
+                    </div>
+                    <div class="form-group">
+                        <label>الأيقونة</label>
+                        <input type="text" id="rank-icon" placeholder="👑" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>اللون</label>
+                        <input type="color" id="rank-color" value="#0B4EFF">
+                    </div>
+                    <div class="form-group">
+                        <label>المستوى</label>
+                        <input type="number" id="rank-level" min="1" max="100" value="1">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>الوصف</label>
+                    <textarea id="rank-desc" rows="3" placeholder="وصف الرتبة"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span>💾</span> حفظ الرتبة
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add News Modal -->
+    <div id="add-news-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2 id="news-modal-title">إضافة خبر جديد</h2>
+            <form id="news-form" class="admin-form">
+                <input type="hidden" id="news-id">
+                <div class="form-group">
+                    <label>عنوان الخبر</label>
+                    <input type="text" id="news-title" placeholder="عنوان الخبر" required>
+                </div>
+                <div class="form-group">
+                    <label>محتوى الخبر</label>
+                    <textarea id="news-content" rows="5" placeholder="محتوى الخبر التفصيلي" required></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>التاريخ</label>
+                        <input type="date" id="news-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="news-pinned">
+                            <span>تثبيت الخبر</span>
+                        </label>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span>💾</span> حفظ الخبر
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification Container -->
+    <div id="notification-container"></div>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>꧁❥❥ 𝐁𝐋𝐔𝐄 𝐋𝐎𝐂𝐊 ❀❀꧂</span>
+            </div>
+            <p class="footer-text">© 2024 BLUE LOCK Guild. جميع الحقوق محفوظة.</p>
+            <div class="footer-links">
+                <a href="#" onclick="scrollToSection('home')">الرئيسية</a>
+                <a href="#" onclick="scrollToSection('members')">الأعضاء</a>
+                <a href="#" onclick="scrollToSection('about')">حول النقابة</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
